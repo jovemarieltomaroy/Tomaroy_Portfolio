@@ -33,7 +33,7 @@ export const projects = [
     title:
       "My.GUIDE: An Enhanced Case Management System with LLM-Based Intervention Recommendations and Analytics Dashboard",
     type: "Web applications",
-    tag: "IN DEVELOPMENT",
+    tag: "UNDERGRADUATE THESIS",
     subtitle: "AI-assisted guidance case management",
     description:
       "A web-based guidance case management system with digital case records, workflow tools, and an analytics dashboard. Leading the team and developing a RAG-based recommendation module using MongoDB Atlas Vector Search and a locally hosted LLM.",
